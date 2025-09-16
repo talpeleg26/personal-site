@@ -1,0 +1,15 @@
+{
+  "name": "firebase-hosting-project",
+  "version": "1.0.0",
+  "description": "A simple project for Firebase Hosting.",
+  "main": "public/app.js",
+  "scripts": {
+    "start": "firebase serve",
+    "deploy": "firebase deploy"
+  },
+  "keywords": [
+    "firebase",
+    "hosting"
+  ],
+  "license": "ISC"
+}

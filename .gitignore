@@ -1,0 +1,15 @@
+# Dependencies
+# Ignore the node_modules directory, which contains installed npm packages.
+node_modules/
+
+# Firebase
+# Ignore Firebase CLI's cache and debug logs.
+.firebase/
+firebase-debug.log*
+
+# IDE & Editor Configuration
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store

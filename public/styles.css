@@ -1,0 +1,81 @@
+/* Reset and base styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Varela Round', sans-serif;
+    /* Dark night background */
+    background-color: #00001a;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden; /* Hide scrollbars that might appear */
+}
+
+/* Canvas for the star background */
+#star-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Place it behind all other content */
+}
+
+/* The main card */
+.card {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* For Safari */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    padding: 32px 48px;
+    text-align: center;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+h1 {
+    font-size: 48px;
+    margin-top: 0;
+    margin-bottom: 32px;
+    color: #fff;
+    letter-spacing: 2px;
+}
+
+.social-links a {
+    color: #fff;
+    font-size: 32px;
+    margin: 0 16px;
+    text-decoration: none; /* Remove the default underline */
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #03a9f4; /* A bright blue for hover */
+    transform: scale(1.2);
+}
+
+/* Source code text in the corner */
+.source-code-text {
+    position: fixed;
+    bottom: 20px;
+    left: 25px;
+    color: rgba(255, 255, 255, 0.4); /* Make it subtle */
+    font-size: 14px;
+    margin: 0;
+}
+
+.source-code-text a {
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none; /* No underline by default */
+    transition: color 0.3s ease;
+}
+
+.source-code-text a:hover {
+    color: #03a9f4; /* Bright blue on hover */
+    text-decoration: underline; /* Underline on hover */
+}
